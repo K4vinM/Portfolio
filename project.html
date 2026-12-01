@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-accent="blue">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project, Kavin Manikandan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html">Kavin</a>
+    <span class="sp"></span>
+    <a class="btn small ghost" href="index.html#projects">All projects</a>
+  </div>
+</header>
+
+<!-- One page for every project that has page:true in projects-data.js.
+     The address looks like project.html?p=slug. Nothing to edit here. -->
+<main class="wrap">
+  <article class="proj" id="proj">
+    <h1 id="p-title"></h1>
+    <p class="where" id="p-where"></p>
+    <ul class="tags" id="p-tags"></ul>
+    <p id="p-sum" class="lead"></p>
+    <div class="gallery">
+      <div class="viewer" id="viewer"></div>
+      <div class="g-bar"><button id="prev" aria-label="Previous">Prev</button><span id="count"></span><button id="next" aria-label="Next">Next</button></div>
+    </div>
+    <div class="md" id="p-md"></div>
+    <p><a class="btn small" id="p-link" href="#" hidden>View project</a></p>
+  </article>
+</main>
+
+<footer class="foot">
+ <div class="wrap">
+  <div class="foot-row">
+    <p>Kavin Manikandan, <span id="year"></span></p>
+    <nav aria-label="Footer"><a href="mailto:kavinmanikandan.mk@gmail.com">Email</a> <a href="https://www.linkedin.com/in/kavinmanikandan">LinkedIn</a> <a href="https://github.com/K4vinM" target="_blank" rel="noopener">GitHub</a> <a href="index.html#projects">All projects</a></nav>
+  </div>
+ </div>
+</footer>
+<script src="marked.js"></script>
+<script src="projects-data.js"></script>
+<script src="project.js"></script>
+</body>
+</html>
